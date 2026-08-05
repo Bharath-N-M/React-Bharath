@@ -1,12 +1,91 @@
-#heading{
-    color: blueviolet;
+@import "tailwindcss";
+/* .header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
 }
-#parent{
-    background-color: beige;
+.logo{
+    padding-left: 20px;
+    width: 150px;
 }
-h1{
-    color: blueviolet;
+ul{
+    display: flex;
+    list-style-type: none;
 }
-h2{
-    color: black;
+ul>li{
+    margin:10px;
+    padding: 10px;    
 }
+.body{
+    border: 1px solid black;
+}
+.search{
+    padding: 10px;;
+}
+.res-card{
+    margin:10px;
+    padding:10px;
+    border: 1px solid black;
+    width: 200px;
+}
+.res-card:hover{
+    cursor: pointer;
+    border: 2px solid black;
+}
+.res-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.res-logo{
+    height: 150px;
+    width: 100%;
+}
+.res-details{
+    text-align: center;
+}
+.search{
+    text-align: center;
+}
+
+.btn{
+    margin: 5px;
+}
+.ID{
+    text-align: center;
+}
+.nav-items{
+    align-items: center;
+}
+.text{
+    text-align: center;
+}
+.hd{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.shimmer-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.shimmer-card {
+   margin: 10px;
+   height: 350px;
+    width: 200px;
+  background-color:#f0f0f0;
+}
+.login-btn{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.user-card{
+    padding:10px;
+    border: 1px solid black;
+}
+.card-link{
+    text-decoration: none;
+    color: inherit;
+} */
+
+/* json.data.cards[4].card.card.gridElements.infoWithStyle.restaurants */
